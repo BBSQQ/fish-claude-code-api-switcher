@@ -1,0 +1,23 @@
+# API keys and sensitive data
+.anthropic_profiles.json
+*.key
+*.secret
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+
+# macOS
+.DS_Store
+._*
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fish shell
+fish_variables
